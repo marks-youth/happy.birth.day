@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4d6d,#ff99c8,#c77dff);
+overflow:hidden;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:20px;
+text-align:center;
+color:#fff;
+box-shadow:0 0 25px rgba(255,255,255,.4);
+animation:fade 2s;
+max-width:500px;
+}
+
+h1{
+font-size:45px;
+margin-bottom:20px;
+animation:beat 1s infinite;
+}
+
+p{
+font-size:20px;
+margin:15px 0;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:#fff;
+color:#ff006e;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff006e;
+color:#fff;
+}
+
+.heart{
+position:absolute;
+font-size:30px;
+animation:float 6s linear infinite;
+}
+
+@keyframes beat{
+50%{
+transform:scale(1.1);
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎉 Happy Birthday ❤️</h1>
+
+<p>Dear My Love 💖</p>
+
+<p>May your life always be filled with happiness, smiles and endless love.</p>
+
+<p>❤️ Since 04 July 2009 ❤️</p>
+
+<button onclick="surprise()">Open Surprise 🎁</button>
+
+</div>
+
+<script>
+
+function surprise(){
+
+alert("💖 Happy Birthday My Love! 💖\n\nYou are the most beautiful part of my life.\nI Love You Forever ❤️");
+
+}
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.innerHTML="❤️";
+
+h.className="heart";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(3+Math.random()*5)+"s";
+
+h.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+</body>
+</html>
